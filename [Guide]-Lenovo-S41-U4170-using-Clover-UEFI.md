@@ -16,7 +16,7 @@ My machine is a u4170 with Samsung 850 EVO SSD, and a TENDA WiFi USB adaptor.
 - (optional) Atheros AR9280 WiFi (AR5BHB92) for native WiFi
 
 ***
-`git clone https://github.com/revosftw/Lenovo-U4170-DSDT-Patch u4170.git`<br>
+`git clone https://github.com/brosahay/Lenovo-U4170-DSDT-Patch u4170.git`<br>
 `cd u4170`<br>
 `./download.sh`<br>
 `make`<br>
